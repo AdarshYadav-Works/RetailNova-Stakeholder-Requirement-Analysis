@@ -1,0 +1,339 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="WMI4vlxrMvwprtlKlba_">
+    <mxGraphModel dx="1061" dy="1187" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#005700;strokeWidth=1;arcSize=18;fontSize=13;fontColor=light-dark(#FFFFFF,#FFFFFF);fillColor=light-dark(#008A00,#006600);" value="Start&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="129" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="186" y="50" as="sourcePoint" />
+            <mxPoint x="186" y="103" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System automatically verifies return eligibility" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="329" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#0050EF,#001933);fontColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=#001DBC;" value="Customer submits online return request" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#0050EF,#001933);fontColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=#001DBC;" value="System generates unique return ID and creates centralized record" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="163" as="sourcePoint" />
+            <mxPoint x="185" y="216" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="274" as="sourcePoint" />
+            <mxPoint x="185" y="327" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="389" as="sourcePoint" />
+            <mxPoint x="185" y="442" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#CCCC00);" value="Return eligible?" vertex="1">
+          <mxGeometry height="80" width="80" x="145" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="225" y="482" as="sourcePoint" />
+            <mxPoint x="292.97" y="482" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-11" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.2684" y="2" as="geometry">
+            <mxPoint x="-1" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#660000);" value="System rejects return and automatically notifies customer with reason" vertex="1">
+          <mxGeometry height="60" width="120" x="297" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="357" y="522" as="sourcePoint" />
+            <mxPoint x="357" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#660000);" value="End - Return Rejected" vertex="1">
+          <mxGeometry height="60" width="120" x="297" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="522" as="sourcePoint" />
+            <mxPoint x="185" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-17" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.0657" y="-2" as="geometry">
+            <mxPoint x="-26" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="Warehouse receives returned product" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="801" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System notifies customer of return approval and updates tracking status" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System automatically assigns return task to warehouse" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="748" as="sourcePoint" />
+            <mxPoint x="185" y="801" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="635" as="sourcePoint" />
+            <mxPoint x="185" y="688" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="343" y="1084" as="sourcePoint" />
+            <mxPoint x="343" y="1107" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="245" y="1306" as="sourcePoint" />
+            <mxPoint x="320.55" y="1306" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-42" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.0954" y="1" as="geometry">
+            <mxPoint x="-2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-27" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="1206" as="sourcePoint" />
+            <mxPoint x="185" y="1259" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="861" as="sourcePoint" />
+            <mxPoint x="185" y="914" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="981" as="sourcePoint" />
+            <mxPoint x="185" y="1034" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="Warehouse inspects product and records inspection results digitally" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="918" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-32" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#CCCC00);" value="Inspection passed?" vertex="1">
+          <mxGeometry height="80" width="80" x="145" y="1014" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="1054" as="sourcePoint" />
+            <mxPoint x="287.97" y="1054" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-34" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.2684" y="2" as="geometry">
+            <mxPoint x="4" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#660000);" value="System records rejection reason and automatically notifies customer" vertex="1">
+          <mxGeometry height="60" width="120" x="288" y="1024" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#660000);" value="End - Return Rejected" vertex="1">
+          <mxGeometry height="60" width="120" x="282" y="1107" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="1094" as="sourcePoint" />
+            <mxPoint x="185" y="1147" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-39" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.0657" y="-2" as="geometry">
+            <mxPoint x="-26" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System validates original transaction, refund amount and duplicate refund risk" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="1146" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-41" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#CCCC00);" value="Refund above ₹5,000 OR suspicious transaction?" vertex="1">
+          <mxGeometry height="96" width="130" x="120" y="1258" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="Finance manually reviews and authorizes refund" vertex="1">
+          <mxGeometry height="60" width="120" x="319" y="1276" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-48" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="1354" as="sourcePoint" />
+            <mxPoint x="185" y="1407" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-49" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.0657" y="-2" as="geometry">
+            <mxPoint x="37" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System performs automated refund authorization checks" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="1406" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-51" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="379.58" y="1494" as="sourcePoint" />
+            <mxPoint x="185.87" y="1494" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-52" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="fqgv_qr0vmOVIIMvQRJ2-45" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="379" y="1494.16" as="sourcePoint" />
+            <mxPoint x="482.88" y="1392" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-53" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="fqgv_qr0vmOVIIMvQRJ2-50" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="1520.04" as="sourcePoint" />
+            <mxPoint x="185" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-54" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#CCCC00);" value="Refund authorized?" vertex="1">
+          <mxGeometry height="80" width="80" x="145" y="1518" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-55" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="225" y="1558" as="sourcePoint" />
+            <mxPoint x="292.97" y="1558" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-56" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-55" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.2684" y="2" as="geometry">
+            <mxPoint x="4" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="Finance reviews exception and records resolution" vertex="1">
+          <mxGeometry height="60" width="120" x="293" y="1532" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-58" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="1598" as="sourcePoint" />
+            <mxPoint x="185" y="1651" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-59" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-58" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.0657" y="-2" as="geometry">
+            <mxPoint x="-26" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System initiates refund through payment gateway within 48 hours of final approval" vertex="1">
+          <mxGeometry height="72" width="120" x="125" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System records refund transaction and approval audit trail" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="1778" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-63" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="1726" as="sourcePoint" />
+            <mxPoint x="185" y="1779" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System reconciles payment confirmation and closes return request" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="2002" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#001933);" value="System updates return tracking status and automatically notifies customer" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="1890" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-67" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="1950" as="sourcePoint" />
+            <mxPoint x="185" y="2003" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-68" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="1838" as="sourcePoint" />
+            <mxPoint x="185" y="1891" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-69" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="348" y="1592" as="sourcePoint" />
+            <mxPoint x="348" y="1645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-70" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="185" y="2059" as="sourcePoint" />
+            <mxPoint x="185" y="2112" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-71" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#006600);" value="End - Refund Processed" vertex="1">
+          <mxGeometry height="60" width="120" x="125" y="2114" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-72" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#CCCC00);" value="Issue Resolved?" vertex="1">
+          <mxGeometry height="80" width="80" x="308" y="1646" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-73" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="348" y="1725" as="sourcePoint" />
+            <mxPoint x="348" y="1778" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-74" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-73" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.0657" y="-2" as="geometry">
+            <mxPoint x="37" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#660000);" value="Record refund rejection and notify customer" vertex="1">
+          <mxGeometry height="60" width="120" x="288" y="1780" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#660000);" value="End - Refund Rejected" vertex="1">
+          <mxGeometry height="60" width="120" x="288" y="1894" as="geometry" />
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-77" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="348" y="1841" as="sourcePoint" />
+            <mxPoint x="348" y="1894" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-78" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="504.22" y="1186" as="sourcePoint" />
+            <mxPoint x="245" y="1186" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-81" connectable="0" parent="fqgv_qr0vmOVIIMvQRJ2-78" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES – Re-Validate" vertex="1">
+          <mxGeometry relative="1" x="-0.4185" y="1" as="geometry">
+            <mxPoint x="-9" y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-79" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="504" y="1688.36" as="sourcePoint" />
+            <mxPoint x="504" y="1187" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-80" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="388" y="1686" as="sourcePoint" />
+            <mxPoint x="504.22" y="1689.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fqgv_qr0vmOVIIMvQRJ2-82" parent="1" style="text;whiteSpace=wrap;html=1;align=center;" value="&lt;h1&gt;&lt;span&gt;&lt;strong&gt;RETAILNOVA&lt;/strong&gt;&lt;/span&gt;&lt;/h1&gt;&lt;h3&gt;&lt;span&gt;&lt;strong&gt;TO-BE Returns and Refund Management Process&lt;/strong&gt;&lt;/span&gt;&lt;/h3&gt;&lt;span&gt;&lt;span&gt;Proposed Automated Workflow | YUVA Internship – Week 2&lt;/span&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="129" width="377.29" x="18" y="-150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
